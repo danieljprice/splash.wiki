@@ -1,6 +1,4 @@
-Installing splash
-
-# Using your package manager
+# Installing splash using your package manager
 
 Macports (Mac OS):
 ```
@@ -11,7 +9,7 @@ Debian/Ubuntu (Linux):
 sudo apt-get install splash
 ```
 
-# Building from source
+# Building splash from source
 
 ## Requirements
 * Fortran and C compilers
